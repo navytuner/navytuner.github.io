@@ -14,6 +14,7 @@ Undergraduate Student, Department of Electrical and Computer Engineering
 <span class="cv-note">GPA: 3.88 / 4.3 (Major 3.96 / 4.3)</span>
 <span class="cv-note">2-year leave for alternative military service</span>
 
+
 ## Experiences
 
 <div class="cv-row">
@@ -58,7 +59,30 @@ Undergraduate Student, Department of Electrical and Computer Engineering
 - Reverse-engineered the MIDI protocol between the host and the GP-100 guitar effects processor
 - Implemented a software interface to control the GP-100 guitar effects processor
 
+
+## Awards and Scholarships
+
+<div class="cv-row">
+  <span><strong>Korea-U.S. Student Exchange Program Scholarship in High-Tech Industry</strong></span>
+  <span class="cv-right">2027</span>
+</div>
+<span class="cv-note">Ministry of Trade, Industry and Energy</span>
+
+<div class="cv-row">
+  <span><strong>Semiconductor-Specialized University Scholarship</strong></span>
+  <span class="cv-right">2023 &ndash; Present</span>
+</div>
+<span class="cv-note">Semiconductor-Specialized University</span>
+
+<div class="cv-row">
+  <span><strong>Merit-Based Academic Excellence Scholarship</strong></span>
+  <span class="cv-right">2022, 2026</span>
+</div>
+<span class="cv-note">Seoul National University</span>
+
+
 ## Coursework
+
 <div class="cv-row">
     <span><strong>Computer Systems</strong></span>
 </div>
