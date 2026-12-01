@@ -2,6 +2,7 @@
 permalink: /about/
 title: "About"
 author_profile: true
+hide_title: true
 ---
 ## Education
 
