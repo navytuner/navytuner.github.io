@@ -51,18 +51,25 @@
     margin-bottom: 0.1em;
   }
 
-  /* Mobile: lay the bar out as [ Seongjun Hong .......... Blog  ☀ ] —
-     title stays on the left, Blog + theme toggle grouped on the right edge. */
+  /* Mobile: never collapse the nav into a hamburger. Keep every item on the bar:
+     [ Seongjun Hong ........... Blog  About  ☀ ] */
   @media (max-width: 600px) {
-    .greedy-nav .visible-links {
-      display: flex;
-      width: 100%;
-      align-items: center;
-    }
-    .greedy-nav .visible-links .masthead__menu-item--lg {
-      margin-right: auto;   /* soaks up the free space, pushing Blog + toggle right */
-      padding-right: 0;
-    }
+    /* hide the hamburger toggle entirely */
+    .greedy-nav > .greedy-nav__toggle { display: none !important; }
+
+    /* flatten the link lists so each item sits directly on the flex bar;
+       this also keeps items visible even if the script moves them to .hidden-links */
+    .greedy-nav { display: flex; align-items: center; width: 100%; }
+    .greedy-nav .visible-links,
+    .greedy-nav .hidden-links,
+    .greedy-nav .hidden-links.hidden { display: contents !important; }
+
+    /* title on the left; Blog, About, theme toggle pushed to the right */
+    .greedy-nav .masthead__menu-item--lg { margin-right: auto; padding-right: 0; }
+
+    /* tighten spacing so everything fits comfortably */
+    .greedy-nav a,
+    .greedy-nav #theme-toggle > button { margin: 0 0.45rem; }
   }
 
   /* --- CV-style entries (About page) --- */
