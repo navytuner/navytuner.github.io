@@ -117,6 +117,13 @@
   .cv-row a:hover {
     text-decoration: underline;
   }
+
+  /* Don't push the first section heading so far below the page title
+     (theme gives every h2 a 2em top margin) */
+  .page__content > h2:first-child,
+  .page__content > h3:first-child {
+    margin-top: 0.4em;
+  }
 </style>
 
 <!-- end custom head snippets -->

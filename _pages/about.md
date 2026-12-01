@@ -3,7 +3,6 @@ permalink: /about/
 title: "About"
 author_profile: true
 ---
-
 ## Education
 
 <div class="cv-row">
