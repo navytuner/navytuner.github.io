@@ -50,6 +50,21 @@
     margin-top: 1.25em;
     margin-bottom: 0.1em;
   }
+
+  /* Mobile: keep all nav links on the bar instead of collapsing "Blog" into the
+     hamburger menu. Shrinking the link margins and title frees enough room for them to fit. */
+  @media (max-width: 600px) {
+    .greedy-nav a,
+    .greedy-nav #theme-toggle > button {
+      margin: 0 0.45rem;
+    }
+    .masthead__menu-item--lg {
+      padding-right: 0.5em;
+    }
+    .masthead__menu-item--lg a {
+      font-size: 0.95rem;
+    }
+  }
 </style>
 
 <!-- end custom head snippets -->
