@@ -42,12 +42,6 @@
          <p class="page__date"><time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}
 
-    {% if post.excerpt and site.read_more != 'enabled' %}
-    <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
-    {% elsif post.excerpt and site.read_more == 'enabled' %}
-    <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}<p><strong><a href="{{ base_path }}{{ post.url }}" rel="permalink">Read more</a></strong></p></div>
-    {% endif %}
-    
     {% include /components/citations.html
         citation=post.citation
         paperurl=post.paperurl

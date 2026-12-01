@@ -20,7 +20,6 @@ title: "My Post Title"
 date: 2026-11-22
 categories: life        # a single category (drives /categories/)
 tags: [project, notes]  # one or more tags (drives /tags/)
-excerpt: "One-line summary shown in listings."
 ---
 
 Post body in Markdown.

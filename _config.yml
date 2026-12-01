@@ -297,6 +297,9 @@ defaults:
 sass:
   sass_dir: _sass
   style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  quiet_deps: true  # silence deprecation warnings from the vendored theme Sass (Susy, etc.)
+  silence_deprecations:
+    - import        # the theme still uses @import; quiet the root-level warnings too
 
 
 # Outputting

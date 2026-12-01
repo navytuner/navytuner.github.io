@@ -51,18 +51,17 @@
     margin-bottom: 0.1em;
   }
 
-  /* Mobile: keep all nav links on the bar instead of collapsing "Blog" into the
-     hamburger menu. Shrinking the link margins and title frees enough room for them to fit. */
+  /* Mobile: lay the bar out as [ Seongjun Hong .......... Blog  ☀ ] —
+     title stays on the left, Blog + theme toggle grouped on the right edge. */
   @media (max-width: 600px) {
-    .greedy-nav a,
-    .greedy-nav #theme-toggle > button {
-      margin: 0 0.45rem;
+    .greedy-nav .visible-links {
+      display: flex;
+      width: 100%;
+      align-items: center;
     }
-    .masthead__menu-item--lg {
-      padding-right: 0.5em;
-    }
-    .masthead__menu-item--lg a {
-      font-size: 0.95rem;
+    .greedy-nav .visible-links .masthead__menu-item--lg {
+      margin-right: auto;   /* soaks up the free space, pushing Blog + toggle right */
+      padding-right: 0;
     }
   }
 </style>
