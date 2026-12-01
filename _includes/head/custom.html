@@ -64,6 +64,51 @@
       padding-right: 0;
     }
   }
+
+  /* --- CV-style entries (About page) --- */
+  /* A row with the main item on the left and dates/place right-aligned */
+  .cv-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.15rem 1rem;
+    margin-top: 0.9em;
+  }
+  .cv-row .cv-right {      /* dates / location, pushed to the right */
+    white-space: nowrap;
+    color: var(--global-text-color);
+    opacity: 0.6;
+    font-size: 0.9em;
+  }
+  /* Small gray sub-line, e.g. "GPA: 3.9 / 4.3" or a role/advisor */
+  .cv-note {
+    display: block;
+    margin-top: 0.1em;
+    color: var(--global-text-color);
+    opacity: 0.6;
+    font-size: 0.85em;
+  }
+
+  /* Compact bullet lists in page content (e.g. About coursework) */
+  .page__content ul li,
+  .page__content ol li {
+    font-size: 0.9em;
+    line-height: 1.4;
+    margin-bottom: 0.1em;
+  }
+  .page__content ul,
+  .page__content ol {
+    margin-top: 0.3em;
+  }
+
+  /* Project-name links in CV rows (e.g. Linux, pwndbg): black, not link-colored */
+  .cv-row a {
+    color: var(--global-text-color);
+  }
+  .cv-row a:hover {
+    text-decoration: underline;
+  }
 </style>
 
 <!-- end custom head snippets -->
